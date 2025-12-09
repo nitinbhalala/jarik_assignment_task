@@ -1,0 +1,27 @@
+{
+  "common": {
+    "welcome": "Bienvenue",
+    "userManagement": "Gestion des utilisateurs",
+    "userManagementDescription": "Affichez et gérez les informations des utilisateurs dans un format propre et organisé.",
+    "id": "ID",
+    "name": "Nom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "role": "Rôle",
+    "status": "Statut",
+    "active": "actif",
+    "inactive": "inactif",
+    "noUsersFound": "Aucun utilisateur trouvé",
+    "search": "Rechercher",
+    "searchPlaceholder": "Rechercher par nom ou email...",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "showing": "Affichage",
+    "to": "à",
+    "of": "sur",
+    "results": "résultats",
+    "errorLoadingUsers": "Erreur lors du chargement des utilisateurs",
+    "retry": "Réessayer"
+  }
+}
+

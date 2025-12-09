@@ -1,0 +1,27 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "userManagement": "User Management",
+    "userManagementDescription": "View and manage user information in a clean, organized format.",
+    "id": "ID",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "role": "Role",
+    "status": "Status",
+    "active": "active",
+    "inactive": "inactive",
+    "noUsersFound": "No users found",
+    "search": "Search",
+    "searchPlaceholder": "Search by name or email...",
+    "previous": "Previous",
+    "next": "Next",
+    "showing": "Showing",
+    "to": "to",
+    "of": "of",
+    "results": "results",
+    "errorLoadingUsers": "Error Loading Users",
+    "retry": "Retry"
+  }
+}
+
